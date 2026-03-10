@@ -1,0 +1,29 @@
+
+QUESTÃO TEÓRICAS
+
+Questão 1: Uma classe abstrata é um modelo que tem como objetivo ser ussado somente em uma classe herdada. Não vai estar de acordo com uma classe abstrata, dando erro, não pode ser instanciada.
+
+Questão 2: Esses símbolos representam se a classe é public ou private, o sinal possitivo quer dizer que é public, portanto, o sinal negativo quer dizer que é private.
+
+Questão 3: É uma herança, a classe Funcionário é a classe mãe, as classes Gerente e Desenvolvedor estão herdando da classe mãe, portanto são chamadas de classe filhas.
+
+Questão 4: O método é abtrato na classe Funcionario, por isso ele não possui implementação nessa classe, por isso, as subclasses são obrigadas a implementarem esse método. O princípio é o Polimorfismo, que permite que o mesmo método tenha comportamento diferentes dependendo da classe que o implementa
+
+Questão 5: Não, como são objetos privatos não podem ser acessados diretamente pelas subclasses. Por métodos como: getSalario(); ou setSalario();, mantendo o encapsulamento dos dados.
+
+
+TEORIA
+
+1. É um paradgima de programação baseada em objetos que representam coisas do mundo real. Vantagens: organização do código e reutilização.
+
+2. É um modelo ou estrutura que define atributos e métodos para criar objetos, organizando as características e comportamentos dentro da programação orientada a objetos.
+
+3. É uma instância de uma classe. A classe é o modelo, e o objeto é o elemento criado a partir dele.
+
+4. É quando uma classe herda características de outra. Vantagens: reutilização do código.
+
+5. É um classe que não pode ser instanciada e serve como base para outras classes. Ela pode ter métodos abstratos e métodos normais que as subclasses utilizam ou implementam.
+
+6. É um contrato de métodos que as classes devem implementar. Ela serve para garantir que diferentes classes tenham os mesmos comportamentos, mesmo sendo diferentes.
+
+7. A interface só define métodos, enquanto a classe abstrata pode ter métodos implementandos e atributos.
